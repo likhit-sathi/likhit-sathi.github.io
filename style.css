@@ -1,0 +1,35 @@
+:root {
+  color-scheme: light dark;
+  --background: #f6faf8; --surface: #ffffff; --text: #171d1a; --muted: #45514b;
+  --border: #c5d0c9; --primary: #004532; --mint: #c8e7d7; --on-mint: #004532;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f1512; --surface: #18201c; --text: #e0e6e2; --muted: #bfc9c2;
+    --border: #3c4741; --primary: #8cd6b7; --mint: #1f4d3c; --on-mint: #c8e7d7;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--background); color: var(--text);
+  font: 400 1rem/1.65 system-ui, "Noto Sans Devanagari", sans-serif;
+}
+:lang(ne) { line-height: 1.8; }
+.page { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+header, footer { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; }
+header { justify-content: space-between; margin-bottom: 2.5rem; }
+footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .9rem; }
+.brand { display: flex; align-items: center; gap: .75rem; color: var(--text); font-weight: 700; text-decoration: none; }
+.brand img { border-radius: 10px; }
+h1 { margin: 0 0 .75rem; font-size: clamp(1.75rem, 6vw, 2.5rem); line-height: 1.2; }
+h2 { margin: 2rem 0 .5rem; font-size: 1.2rem; line-height: 1.4; }
+:lang(ne) h1, h1:lang(ne) { line-height: 1.45; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+a { color: var(--primary); text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; border-radius: 4px; }
+.lead { color: var(--muted); font-size: 1.1rem; }
+.note { padding: 1rem 1.25rem; border-radius: 12px; background: var(--mint); color: var(--on-mint); }
+.note p:last-child { margin: 0; }
+.muted { color: var(--muted); }
+.translation { margin-top: 3.5rem; padding-top: 2.5rem; border-top: 1px solid var(--border); }
